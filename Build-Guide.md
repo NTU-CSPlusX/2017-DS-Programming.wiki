@@ -1,4 +1,3 @@
-# Build Guide
 
 - 使用Makefile與自己開發的[pvm](https://github.com/wush978/pvm.yml)做R套件的管理工具。
 - 本專案所使用的套件都會放在`.lib`底下
